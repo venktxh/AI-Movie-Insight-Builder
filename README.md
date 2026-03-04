@@ -21,6 +21,14 @@ An AI-powered web application that analyzes movie details and provides audience 
 * Popular movie quick-access buttons for easy testing
 
 ---
+## ⚠️ Notes / Assumptions
+
+* The application integrates with the **Google Gemini API** for generating audience sentiment insights.
+* The current API key used during development may not have sufficient free-tier quota for `generateContent`.
+* To ensure the application remains stable and functional, a **fallback sentiment response system** has been implemented.
+* If a valid Gemini API key with available quota is provided, the application will automatically generate **real AI-based insights** instead of the fallback response.
+* This approach ensures the app can still be tested and demonstrated even when AI API limits are reached.
+
 
 ## 🛠 Tech Stack
 
@@ -129,6 +137,7 @@ Steps:
 * Improved AI prompt engineering
 
 ---
+
 
 ## 👨‍💻 Author
 
