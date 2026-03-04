@@ -1,36 +1,136 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Movie Insight Builder 🎬🤖
 
-## Getting Started
+An AI-powered web application that analyzes movie details and provides audience sentiment insights using modern web technologies and generative AI.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
+* Search movies using **IMDb ID**
+* Fetch movie details from **OMDb API**
+* Display:
+
+  * Movie Poster
+  * Title
+  * Release Year
+  * IMDb Rating
+  * Plot Summary
+  * Cast List
+* **AI-powered sentiment analysis**
+* Audience insights and highlights generated using **Gemini API**
+* Fallback sentiment system if AI quota is unavailable
+* Clean **responsive UI with Tailwind CSS**
+* Popular movie quick-access buttons for easy testing
+
+---
+
+## 🛠 Tech Stack
+
+Frontend
+
+* Next.js
+* React
+* Tailwind CSS
+
+Backend
+
+* Next.js API Routes
+
+APIs
+
+* OMDb API (movie data)
+* Gemini API (AI sentiment analysis)
+
+---
+
+## 📂 Project Structure
+
+src
+├── app
+│   ├── api
+│   │   ├── movie
+│   │   └── sentiment
+│   ├── page.tsx
+│   └── layout.tsx
+│
+├── components
+│   ├── SearchBar.tsx
+│   ├── MovieCard.tsx
+│   ├── CastList.tsx
+│   └── SentimentCard.tsx
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone the repository
+
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+
+cd ai-movie-insight
+
+### 2️⃣ Install dependencies
+
+npm install
+
+### 3️⃣ Create environment file
+
+Create a `.env.local` file in the root directory and add:
+
+OMDB_API_KEY=your_omdb_key
+GEMINI_API_KEY=your_gemini_key
+
+### 4️⃣ Run the development server
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧠 AI Sentiment Analysis
 
-To learn more about Next.js, take a look at the following resources:
+The application uses **Gemini AI** to analyze the movie plot and generate:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Audience sentiment summary
+* Sentiment classification
+  (positive / mixed / negative)
+* Key audience insight highlights
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Fallback System
 
-## Deploy on Vercel
+If Gemini API quota is unavailable, the application automatically returns a fallback sentiment response to ensure the system remains functional.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Providing a valid API key with available quota will enable real AI-generated insights.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🌐 Deployment
+
+This project can be deployed easily using **Vercel**.
+
+Steps:
+
+1. Push the repository to GitHub
+2. Import the project into Vercel
+3. Add environment variables:
+
+   * OMDB_API_KEY
+   * GEMINI_API_KEY
+
+---
+
+## 💡 Future Improvements
+
+* Review sentiment from real user reviews
+* Sentiment visualization charts
+* Movie recommendation system
+* Actor profile images
+* Improved AI prompt engineering
+
+---
+
+## 👨‍💻 Author
+
+S. Venkateswara Reddy
+Computer Science Student | Full Stack Developer
